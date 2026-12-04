@@ -11,7 +11,7 @@ var e=`:root{--carvao:#14100d;--brasa:#c4501c;--brasa-clara:#e8843c;--inox:#d7db
     <div class="onb-hero-esq">
       <p class="onb-marca">Olho na Brasa</p>
       <h1>Kit Premium<br>em Inox.</h1>
-      <p class="onb-prova"><span class="onb-estrelas" aria-hidden="true">★★★★★</span> +100 mil churrasqueiras entregues</p>
+      <p class="onb-prova"><span class="onb-estrelas" aria-hidden="true">★★★★★</span> +10 mil churrasqueiras entregues</p>
     </div>
     <div class="onb-hero-dir">
       <p>Feito na medida da sua churrasqueira.<br>15 anos de garantia.</p>
@@ -239,8 +239,8 @@ var e=`:root{--carvao:#14100d;--brasa:#c4501c;--brasa-clara:#e8843c;--inox:#d7db
       <h2 id="onb-rev-t" class="onb-centro">O que nossos clientes<br><span>dizem no Google.</span></h2>
       <div class="onb-rev-resumo">
         <div class="onb-rev-g">${be}<span>Google</span></div>
-        <div class="onb-rev-nota"><span class="onb-rev-estrelas" aria-label="4,7 de 5 estrelas"><i style="--p:94%"></i></span></div>
-        <p>41 avaliações</p>
+        <div class="onb-rev-nota"><span class="onb-rev-estrelas" aria-label="4,9 de 5 estrelas"><i style="--p:98%"></i></span></div>
+        <p>73 avaliações</p>
         <a href="${pe}" target="_blank" rel="noopener">Ver todas no Google Maps ›</a>
       </div>
     </div>
