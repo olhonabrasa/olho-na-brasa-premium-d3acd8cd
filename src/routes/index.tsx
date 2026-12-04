@@ -342,7 +342,7 @@ const benefits = [
   "Sob medida",
   "15 anos de garantia",
   "Produção Artesanal",
-  "★★★★★ 100.000+ churrasqueiras entregues",
+  "★★★★★ +10 mil churrasqueiras entregues",
   "Acabamento premium",
 ];
 
@@ -1099,7 +1099,7 @@ function ProcessSection({ onOpenModal }: { onOpenModal: () => void }) {
             feito à mão para durar a vida toda.
           </p>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-            Desde 2019 já transformamos mais de 100 mil churrasqueiras Brasil afora. Aqui nada é de prateleira: seu kit
+            Desde 2019 já transformamos mais de 10 mil churrasqueiras Brasil afora. Aqui nada é de prateleira: seu kit
             é fabricado só depois do pedido — e sai com 15 anos de garantia.
           </p>
           <ul className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -1526,7 +1526,7 @@ function GoogleReviewsSection({ onOpenModal }: { onOpenModal: () => void }) {
           <GoogleLogo className="h-6 w-6" />
           <span className="text-lg font-semibold text-foreground">Google</span>
         </div>
-        <div className="flex items-center gap-0.5" aria-label="4.7 de 5 estrelas">
+        <div className="flex items-center gap-0.5" aria-label="4.9 de 5 estrelas">
           {[0, 1, 2, 3].map((i) => (
             <Star key={i} className="h-5 w-5 fill-current" style={{ color: "#FFB800" }} aria-hidden="true" />
           ))}
@@ -1538,7 +1538,7 @@ function GoogleReviewsSection({ onOpenModal }: { onOpenModal: () => void }) {
           </div>
         </div>
         <p className="text-sm" style={{ color: "#888" }}>
-          41 avaliações
+          73 avaliações
         </p>
         <a
           href={mapsUrl}

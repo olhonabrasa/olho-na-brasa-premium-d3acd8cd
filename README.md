@@ -145,7 +145,7 @@ Cada seção deve ter animação **fade-in on scroll** usando Intersection Obser
 
 ```
 [Badge no topo da imagem]
-★★★★★  100.000+ churrasqueiras entregues
+★★★★★  +10 mil churrasqueiras entregues
 
 [Headline — sobre o gradiente escuro]
 Sua churrasqueira merece um upgrade de verdade.
